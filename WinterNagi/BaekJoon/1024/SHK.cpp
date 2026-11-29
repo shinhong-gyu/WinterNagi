@@ -38,10 +38,12 @@ int main()
 
 		sum = (a * 2 + l - 1) * l / 2;
 	}
+
 	if (sum != n)
 	{
 		cout << -1; return 0;
 	}
+
 	for (int i = 0; i < l; i++)
 	{
 		cout << a + i << ' ';
