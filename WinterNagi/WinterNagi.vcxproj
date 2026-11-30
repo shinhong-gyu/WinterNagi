@@ -142,6 +142,7 @@
     <ClCompile Include="BaekJoon\10811\mani.cpp" />
     <ClCompile Include="BaekJoon\2491\ragi.cpp" />
     <ClCompile Include="BaekJoon\1057\ragi.cpp" />
+    <ClCompile Include="BaekJoon\2210\ragi.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="BaekJoon\1052\SHK.cpp" />
