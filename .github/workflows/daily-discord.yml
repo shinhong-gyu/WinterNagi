@@ -1,10 +1,6 @@
 name: Daily Discord Summary
 
 on:
-  schedule:
-    # Every day at 00:17 Korea time; summarizes the preceding calendar day.
-    - cron: "17 0 * * *"
-      timezone: "Asia/Seoul"
   workflow_dispatch:
     inputs:
       report_date:
