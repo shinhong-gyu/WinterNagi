@@ -68,5 +68,8 @@
     <ClCompile Include="BaekJoon\1101\SHK.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
+    <ClCompile Include="BaekJoon\10812\SHK.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
