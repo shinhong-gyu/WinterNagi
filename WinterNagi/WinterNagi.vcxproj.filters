@@ -20,6 +20,7 @@
     <Filter Include="BaekJoon\2491" />
     <Filter Include="BaekJoon\1057" />
     <Filter Include="BaekJoon\2210" />
+    <Filter Include="BaekJoon\1913" />
     <Filter Include="BaekJoon\1083" />
     <ClCompile Include="BaekJoon\2491\ragi.cpp">
       <Filter>BaekJoon\2491</Filter>
@@ -29,6 +30,9 @@
     </ClCompile>
     <ClCompile Include="BaekJoon\2210\ragi.cpp">
       <Filter>BaekJoon\2210</Filter>
+    </ClCompile>
+    <ClCompile Include="BaekJoon\1913\ragi.cpp">
+      <Filter>BaekJoon\1913</Filter>
     </ClCompile>
     <ClCompile Include="BaekJoon\1083\SHK.cpp">
       <Filter>BaekJoon\1083</Filter>
