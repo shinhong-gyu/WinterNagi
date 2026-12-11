@@ -43,16 +43,16 @@ int main()
 		for (int j = 0; j < M; j++)
 		{
 
-			for (int k = 1; isValid(i + k, j) && isValid(i, j+k); k++)
+			for (int k = 1; isValid(i + k, j) && isValid(i, j + k) && isValid(i + k, j + k); k++)
 			{
 				bool isSquare = false;
 				int a = sqaure[i][j];
 
-				if (isValid(i + k, j) && sqaure[i + k][j] == a)
+				if (sqaure[i + k][j] == a)
 				{
-					if (isValid(i, j + k) && sqaure[i][j + k] == a)
+					if (sqaure[i][j + k] == a)
 					{
-						if (isValid(i + k, j + k) && sqaure[i + k][j + k] == a)
+						if (sqaure[i + k][j + k] == a)
 						{
 							isSquare = true;
 						}
